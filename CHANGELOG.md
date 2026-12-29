@@ -4,6 +4,7 @@
 
 | 버전 | 배포일 | 주요 변경 사항 |
 | --- | --- | --- |
+| [0.2.6](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.2.6) | 2026-12-29 | 왼쪽 메뉴에서 선택한 탭만 형광색으로 표시하고, 홈페이지에서 Mac용 앱을 바로 받을 수 있게 했어요. |
 | [0.2.5](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.2.5) | 2026-12-28 | 100만 EXP부터 퍼센트만 보여도 획득 알림과 파티 보너스를 읽어 측정을 이어가요. |
 | [0.2.4](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.2.4) | 2026-12-28 | 캐릭터 순서와 득템 영상 길이를 바꾸고, 캐릭터 목록 아래에서 바로 업데이트할 수 있어요. |
 | [0.2.3](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.2.3) | 2026-12-28 | 월간 달력에서 날짜별 사냥 기록을 보고 캐릭터 외형을 표시할 수 있어요. |

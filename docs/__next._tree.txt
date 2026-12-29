@@ -1,0 +1,6 @@
+:HL["/mapling-releases/_next/static/css/86ccddd8c4cf48f8.css","style"]
+:HL["/mapling-releases/_next/static/css/3a62dcdba772c70c.css","style"]
+:HL["/mapling-releases/images/leaf.svg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"(ko)","h":112,"c":"$Q2"}]]
+0:{"b":"imiWzT0nD6FOUS6txntao","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
