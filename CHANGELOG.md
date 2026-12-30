@@ -4,6 +4,7 @@
 
 | 버전 | 배포일 | 주요 변경 사항 |
 | --- | --- | --- |
+| [0.4.0](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.4.0) | 2026-12-31 | 코디에서 의상을 염색하고, 만지의 칼 같은 얼리 패키지와 장송의 프리렌 콜라보 의상까지 입어 볼 수 있어요. |
 | [0.3.2](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.3.2) | 2026-12-30 | 토르 오버레이 테마에서 붉은 망토를 빼고, 번개가 테두리를 따라 흐르도록 다시 그렸어요. |
 | [0.3.1](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.3.1) | 2026-12-30 | 100만 EXP를 넘어 퍼센트만 보일 때 측정이 멈추던 문제를 고쳤어요. |
 | [0.3.0](https://github.com/builder-mafia/mapling-releases/releases/tag/v0.3.0) | 2026-12-30 | 코디 탭에서 캐시 의상과 헤어를 입어 보고, 사냥할수록 강해지는 오버레이 테마 12종을 고를 수 있어요. |
