@@ -1,6 +1,6 @@
-:HL["/mapling-releases/_next/static/css/4fc913ff2ac2bcfe.css","style"]
+:HL["/mapling-releases/_next/static/css/182e2a3fdd59dc94.css","style"]
 :HL["/mapling-releases/_next/static/css/3a62dcdba772c70c.css","style"]
 :HL["/mapling-releases/images/leaf.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"en","h":112,"c":"$Q2"}]]
-0:{"b":"svYzbyu0XYc294fxEnNNQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"b5dtc0Qf0du9YSTw9hNWI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
