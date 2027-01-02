@@ -1,4 +1,4 @@
-:HL["/mapling-releases/_next/static/css/182e2a3fdd59dc94.css","style"]
+:HL["/mapling-releases/_next/static/css/678a5a8df5d6f44d.css","style"]
 :HL["/mapling-releases/images/leaf.svg","image"]
 :HL["/mapling-releases/images/star.svg","image"]
 :HL["/mapling-releases/images/bolt.svg","image"]
@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"patch-notes","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"en","h":112,"c":"$Q2"}]]
-0:{"b":"b5dtc0Qf0du9YSTw9hNWI","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_xabSbH5yY7tZUZMw4DWJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
